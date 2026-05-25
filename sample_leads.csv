@@ -1,0 +1,6 @@
+first_name,company_name,title,active_job_postings_count,top_3_open_roles,funding_amount,funding_date,current_ats,talent_team_size
+Elena,DataFlow,VP of Engineering,12,"Senior Frontend Engineer, DevOps Lead, Product Manager",$15M,2023-08-12,Greenhouse,2
+Marcus,CloudScale Inc.,Head of Talent,8,"Account Executive, Full Stack Developer, Data Scientist",$25M,2024-01-05,Lever,1
+Sarah,NexGen AI,Director of Operations,15,"Machine Learning Engineer, Backend Engineer, Sales Director",$40M,2024-03-20,Ashby,3
+David,BuildSecure,CTO,5,"Security Engineer, SRE, Marketing Lead",$12M,2023-11-10,Workable,1
+Jennifer,HealthSync,Chief People Officer,20,"Clinical Director, iOS Developer, Product Designer",$50M,2024-02-15,Greenhouse,4
